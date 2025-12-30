@@ -25,15 +25,44 @@ export default function ProjectDetail({ title, image, stacks, link_demo, link_gi
             ))}
           </div>
         </div>
-        <ProjectLink title={title} link_demo={link_demo || ''} link_github={link_github || ''} />
+        {/* <ProjectLink title={title} link_demo={link_demo || ''} link_github={link_github || ''} /> */}
       </div>
-      <Image
-        src={getCloudinaryUrl(image)}
+      {/* <Image
+        src={image}
         width={800}
         height={400}
         alt={title}
         className="transition-all duration-300 hover:scale-105"
-      />
+      /> */}
+      {image.includes('player.cloudinary.com') ? (
+            // <video
+            //   autoPlay
+            //   muted
+            //   loop
+            //   playsInline
+            //   className="h-full w-full object-cover"
+            // >
+            //   <source
+            //     src={image}
+            //     type="video/mp4"
+            //   />
+            // </video>
+              <iframe
+                src={image}
+                allow="autoplay; fullscreen"
+                className="h-full w-full min-h-[500px]"
+                frameBorder="0"
+              />
+
+          ) : (
+            <Image
+              src={image}
+              width={400}
+              height={200}
+              alt={title}
+              className="transition-all duration-300 hover:scale-105"
+            />
+          )}
       {content && (
         <div className="mt-5 space-y-6 leading-[1.8] dark:text-neutral-300">
           <MDXComponent>{content}</MDXComponent>

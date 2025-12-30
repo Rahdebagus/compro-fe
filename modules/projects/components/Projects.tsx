@@ -7,7 +7,7 @@ import { IProjectsItemProps } from '@/common/types/projects'
 import ProjectCard from './ProjectCard'
 
 export default function Projects({ projects }: IProjectsItemProps) {
-  const fiteredProjects = projects.filter(project => project?.is_show)
+  const fiteredProjects = projects
 
   if (fiteredProjects.length === 0) {
     return 'no data'

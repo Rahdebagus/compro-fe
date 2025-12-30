@@ -48,53 +48,14 @@ export const MOCK_CODEBAYU_DATA: ICodeBayuData = {
       title: 'E-Commerce Platform',
       slug: 'e-commerce-platform',
       description: 'A modern e-commerce platform built with Next.js and TypeScript, featuring real-time inventory management and payment integration.',
-      image: 'https://via.placeholder.com/600x400/4F46E5/FFFFFF?text=E-Commerce',
+      image: 'https://res.cloudinary.com/dmlored1s/image/upload/v1767092564/foto_profile_nuc2ca.jpg',
       link_demo: 'https://demo-ecommerce.example.com',
       link_github: 'https://github.com/username/ecommerce-platform',
-      stacks: ['Next.js', 'TypeScript', 'TailwindCSS', 'Prisma', 'PostgreSQL'],
+      stacks: ['Maya', 'Photoshop'],
       content: 'Full project documentation and implementation details...',
       is_show: true,
       is_featured: true
     },
-    {
-      id: 2,
-      title: 'Task Management App',
-      slug: 'task-management-app',
-      description: 'A collaborative task management application with real-time updates, team collaboration features, and advanced filtering.',
-      image: 'https://via.placeholder.com/600x400/10B981/FFFFFF?text=Task+Manager',
-      link_demo: 'https://demo-taskmanager.example.com',
-      link_github: 'https://github.com/username/task-manager',
-      stacks: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.io'],
-      content: null,
-      is_show: true,
-      is_featured: true
-    },
-    {
-      id: 3,
-      title: 'Weather Dashboard',
-      slug: 'weather-dashboard',
-      description: 'A beautiful weather dashboard with forecasts, interactive maps, and location-based weather alerts.',
-      image: 'https://via.placeholder.com/600x400/F59E0B/FFFFFF?text=Weather+App',
-      link_demo: 'https://demo-weather.example.com',
-      link_github: null,
-      stacks: ['Vue.js', 'TypeScript', 'Chart.js', 'OpenWeather API'],
-      content: 'Weather dashboard with advanced features...',
-      is_show: true,
-      is_featured: false
-    },
-    {
-      id: 4,
-      title: 'Portfolio Website',
-      slug: 'portfolio-website',
-      description: 'A personal portfolio website showcasing projects, skills, and blog posts with a modern design.',
-      image: 'https://via.placeholder.com/600x400/8B5CF6/FFFFFF?text=Portfolio',
-      link_demo: null,
-      link_github: 'https://github.com/username/portfolio',
-      stacks: ['Next.js', 'MDX', 'TailwindCSS', 'Framer Motion'],
-      content: null,
-      is_show: false,
-      is_featured: false
-    }
   ],
   learns: [
     {

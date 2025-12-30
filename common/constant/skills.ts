@@ -1,24 +1,40 @@
 export const SKILLS = [
-  'Next.js',
-  'React.js',
-  'Nuxt.js',
-  'Vue.js',
-  'React Native',
-  'Jest',
-  'Redux',
-  'React Query',
-  'Node JS',
-  'Express.js',
-  'TailwindCSS',
-  'Material UI',
-  'Bootstrap',
-  'ChakraUI',
-  'Firebase',
-  'PostgreSql',
-  'Prisma',
-  'SASS',
-  'JavaScript',
-  'TypeScript',
-  'HTML',
-  'CSS'
+  // 3D Software
+  'Blender',
+  'Cinema 4D',
+  'Maya',
+  '3ds Max',
+  'SketchUp',
+  'ZBrush',
+
+  // Adobe Creative Suite
+  'Photoshop',
+  'Illustrator',
+  'After Effects',
+  'Premiere Pro',
+  'InDesign',
+  'Lightroom',
+  'Adobe XD',
+
+  // Game Engines & Real-time 3D
+  'Unity',
+  'Unreal Engine',
+
+  // Texturing & Materials
+  'Substance Painter',
+  'Substance Designer',
+
+  // UI/UX & Design Tools
+  'Figma',
+  'Canva',
+
+  // Open Source Alternatives
+  'GIMP',
+  'Inkscape',
+
+  // Other Professional Tools
+  'Affinity Designer',
+  'Affinity Photo',
+  'AutoCAD',
+  '3D Printing'
 ]

@@ -20,13 +20,35 @@ export default function ProjectCard({ title, slug, description, image, stacks, i
           </div>
         )}
         <div className="relative aspect-video w-full overflow-hidden rounded-t-xl object-cover object-left">
-          <Image
-            src={getCloudinaryUrl(image) || PLACEHOLDER_URL}
-            width={400}
-            height={200}
-            alt={title}
-            className="h-full w-full object-cover"
-          />
+          {image.includes('player.cloudinary.com') ? (
+            // <video
+            //   autoPlay
+            //   muted
+            //   loop
+            //   playsInline
+            //   className="h-full w-full object-cover"
+            // >
+            //   <source
+            //     src={image}
+            //     type="video/mp4"
+            //   />
+            // </video>
+            <iframe
+              src={image}
+              allow="autoplay; fullscreen"
+              className="h-full w-full"
+              frameBorder="0"
+            />
+
+          ) : (
+            <Image
+              src={image}
+              width={400}
+              height={200}
+              alt={title}
+              className="h-full w-full object-cover"
+            />
+          )}
         </div>
         <div className="space-y-2 p-5">
           <div className="font-sora cursor-pointer text-lg text-neutral-700 transition-all duration-300 dark:text-neutral-300 dark:hover:text-teal-400 lg:hover:text-teal-800">
