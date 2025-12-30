@@ -7,10 +7,9 @@ import {
   BiLeaf as ProfileIcon,
   BiArchive as ProjectIcon
 } from 'react-icons/bi'
-import { BsDiscord as DiscordIcon, BsGithub as GithubIcon, BsLinkedin as LinkedinIcon } from 'react-icons/bs'
+import { BsLinkedin as LinkedinIcon, BsWhatsapp as WhatsappIcon, BsInstagram as InstagramIcon, BsTiktok as TiktokIcon } from 'react-icons/bs'
 import { LuTrello, LuWorkflow } from 'react-icons/lu'
 import { PiChatTeardropDotsBold as ChatIcon } from 'react-icons/pi'
-import { RiNpmjsFill as NpmIcon } from 'react-icons/ri'
 
 import { MenuItemProps, SocialMedia } from '../types/menu'
 
@@ -100,22 +99,34 @@ export const MENU_ITEMS: MenuItemProps[] = [
 
 export const SOCIAL_MEDIA: SocialMedia[] = [
   {
-    id: 'GitHub',
-    title: 'Explore the code',
-    description: 'Explore the source code for all my projects on GitHub.',
-    href: 'https://github.com/codebayu',
-    icon: <GithubIcon className="text-xl md:text-3xl" />,
+    id: 'TikTok',
+    title: 'Follow for content',
+    description: 'Watch short-form videos and coding tips on TikTok.',
+    href: 'https://www.tiktok.com/@geminiixgemini',
+    icon: <TiktokIcon className="text-xl md:text-3xl" />,
     classContainer:
-      'border-slate-300 from-slate-100 to-slate-200 dark:border-slate-600 dark:from-slate-900 dark:to-slate-950',
-    classText: 'text-slate-800 dark:text-slate-400',
-    classLink: 'bg-slate-800 hover:bg-slate-700 dark:bg-slate-400 dark:hover:bg-slate-300',
-    classIcon: 'bg-slate-800 dark:bg-slate-500'
+      'border-slate-800 from-slate-700 to-slate-900 dark:border-slate-600 dark:from-slate-900 dark:to-slate-950',
+    classText: 'text-white dark:text-slate-400',
+    classLink: 'bg-slate-900 hover:bg-slate-800 dark:bg-slate-400 dark:hover:bg-slate-300',
+    classIcon: 'bg-slate-900 dark:bg-slate-500'
   },
   {
-    id: 'Linkedin',
+    id: 'Instagram',
+    title: 'Follow my journey',
+    description: 'Stay updated with my latest projects and daily coding life.',
+    href: 'https://www.instagram.com/wahhdeee/',
+    icon: <InstagramIcon className="text-xl md:text-3xl" />,
+    classContainer:
+      'border-pink-300 from-pink-100 to-pink-200 dark:border-pink-600 dark:from-pink-900 dark:to-pink-950',
+    classText: 'text-pink-600 dark:text-pink-400',
+    classLink: 'bg-pink-600 hover:bg-pink-500 dark:bg-pink-400 dark:hover:bg-pink-300',
+    classIcon: 'bg-pink-600 dark:bg-pink-500'
+  },
+  {
+    id: 'LinkedIn',
     title: 'Let`s connect',
     description: 'Connect for collaboration or explore my professional experience.',
-    href: 'https://www.linkedin.com/in/bayu-setiawan99/',
+    href: 'https://www.linkedin.com/in/igmn-bagus-dwika-w-7a0785291/',
     icon: <LinkedinIcon className="text-xl md:text-3xl" />,
     classContainer:
       'border-blue-300 from-blue-100 to-blue-200 dark:border-blue-600 dark:from-blue-900 dark:to-blue-950',
@@ -124,28 +135,16 @@ export const SOCIAL_MEDIA: SocialMedia[] = [
     classIcon: 'bg-blue-600 dark:bg-blue-500'
   },
   {
-    id: 'NPM',
-    title: 'Open source',
-    description: 'Install and contribute to my open-source projects.',
-    href: 'https://www.npmjs.com/~bayu-setiawan',
-    icon: <NpmIcon className="text-xl md:text-3xl" />,
+    id: 'WhatsApp',
+    title: 'Send me a message',
+    description: 'Reach out directly via WhatsApp for quick conversations.',
+    href: 'https://wa.me/+6289686000991',
+    icon: <WhatsappIcon className="text-xl md:text-3xl" />,
     classContainer:
-      'border-rose-300 from-rose-100 to-rose-200 dark:border-rose-600 dark:from-rose-900 dark:to-rose-950',
-    classText: 'text-rose-700 dark:text-rose-400',
-    classLink: 'bg-rose-700 hover:bg-rose-600 dark:bg-rose-400 dark:hover:bg-rose-300',
-    classIcon: 'bg-rose-700 dark:bg-rose-500'
-  },
-  {
-    id: 'Discord',
-    title: 'Chat with the community',
-    description: 'Join over 1,000+ others developers on The Code Bayu Discord.',
-    href: 'https://discord.gg/76UFeGdXy6',
-    icon: <DiscordIcon className="text-xl md:text-3xl" />,
-    classContainer:
-      'border-purple-300 from-purple-100 to-purple-200 dark:border-purple-600 dark:from-purple-900 dark:to-purple-950',
-    classText: 'text-purple-600 dark:text-purple-400',
-    classLink: 'bg-purple-600 hover:bg-purple-500 dark:bg-purple-400 dark:hover:bg-purple-300',
-    classIcon: 'bg-purple-600 dark:bg-purple-500'
+      'border-green-300 from-green-100 to-green-200 dark:border-green-600 dark:from-green-900 dark:to-green-950',
+    classText: 'text-green-600 dark:text-green-400',
+    classLink: 'bg-green-600 hover:bg-green-500 dark:bg-green-400 dark:hover:bg-green-300',
+    classIcon: 'bg-green-600 dark:bg-green-500'
   }
 ]
 

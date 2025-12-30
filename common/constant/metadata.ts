@@ -1,16 +1,16 @@
 export const METADATA = {
-  creator: 'Bayu Setiawan',
-  description: 'Personal website, portfolio, blog, software engineer roadmap, programming tips of Code Bayu',
-  keyword: 'codebayu, bayu setiawan, programming tips, belajar javascript, belajar typescript',
+  creator: 'Ngurah Bagus',
+  description: 'Personal website dan portofolio Ngurah Bagus sebagai graphic designer, menampilkan karya desain grafis, branding, visual kreatif, dan konten digital.',
+  keyword: 'ngurah bagus, graphic designer, desain grafis, branding, visual design, logo design, content creator, desain visual',
   authors: {
-    name: 'Bayu Setiawan',
+    name: 'Ngurah Bagus',
     url: process.env.DOMAIN
   },
   openGraph: {
     url: process.env.DOMAIN,
-    siteName: 'Code Bayu',
+    siteName: 'Ngurah Bagus',
     locale: 'id-ID'
   },
-  exTitle: '| Code Bayu',
-  profile: 'https://res.cloudinary.com/codebayu/image/upload/f_auto,q_auto/v1/codebayu/logo'
+  exTitle: '| Ngurah Bagus',
+  profile: 'https://res.cloudinary.com/dmlored1s/image/upload/v1767092564/foto_profile_nuc2ca.jpg'
 }

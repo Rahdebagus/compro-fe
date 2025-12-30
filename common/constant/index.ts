@@ -2,7 +2,7 @@ import { getCloudinaryUrl } from '../libs/cloudinary'
 
 export const PLACEHOLDER_URL = getCloudinaryUrl('/placeholder')
 export const BACKDROP_IMAGE = getCloudinaryUrl('/backdrop')
-export const PROFILE_URL = getCloudinaryUrl('/profile')
+export const PROFILE_URL = "https://res.cloudinary.com/dmlored1s/image/upload/v1767092564/foto_profile_nuc2ca.jpg"
 export const RESUME_URL = getCloudinaryUrl('/resume')
 
 export const DEVTO_PROFILE = 'https://dev.to/codebayu'

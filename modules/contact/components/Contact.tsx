@@ -7,8 +7,8 @@ export default function Contact() {
   return (
     <>
       <ContactList />
-      <Breakline className="my-6" />
-      <ContactForm />
+      {/* <Breakline className="my-6" /> */}
+      {/* <ContactForm /> */}
     </>
   )
 }
